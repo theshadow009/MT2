@@ -1,0 +1,90 @@
+body {
+  margin: 0;
+  font-family: Poppins, sans-serif;
+  text-align: center;
+  color: #555;
+  border-top: 2px solid #b0154a;
+}
+h1 {
+  font:
+    32px "Noto Serif",
+    serif;
+  color: #222;
+  margin: 5px 0 15px;
+}
+.sub {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+.line {
+  width: 100px;
+  height: 2px;
+  background: #2f86d6;
+  margin: 15px auto 60px;
+}
+.container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+.card {
+  width: 180px;
+  padding: 20px 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border-radius: 15px;
+  background: linear-gradient(#eef5fd 90px, #fde3c4 90px);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.12);
+}
+.card img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+  background: #fff;
+}
+h3 {
+  font-size: 13px;
+  font-weight: 400;
+  margin: 12px 0 2px;
+}
+p {
+  font-size: 10px;
+  margin: 0;
+}
+.icons {
+  display: flex;
+  gap: 10px;
+  margin: 12px 0 18px;
+}
+.icons a {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.fb {
+  background: #3b5998;
+}
+.tw {
+  background: #1da1f2;
+}
+.ig {
+  background: #e1306c;
+}
+.btn {
+  background: #000;
+  color: #fff;
+  font-size: 10px;
+  font-weight: 600;
+  padding: 3px 18px;
+  border-radius: 20px;
+  text-decoration: none;
+}
